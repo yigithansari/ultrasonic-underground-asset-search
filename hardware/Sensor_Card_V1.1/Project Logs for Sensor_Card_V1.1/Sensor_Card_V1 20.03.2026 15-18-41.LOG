@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=+5 Pin=CN2-7
+Added Pin To Net: NetName=+5 Pin=CN2-8
+Added Pin To Net: NetName=NetCN2_7 Pin=CN2-7
+Added Pin To Net: NetName=NetCN2_7 Pin=R6-1
+Added Pin To Net: NetName=NetCN2_7 Pin=U1-14
+Added Net: Name=NetCN2_7

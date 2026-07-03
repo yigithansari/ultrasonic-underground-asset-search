@@ -1,0 +1,6 @@
+../Src/usbd_cdc_if.c:30:15:CDC_DeInit_FS	1
+../Src/usbd_cdc_if.c:35:15:CDC_Control_FS	1
+../Src/usbd_cdc_if.c:52:15:CDC_TransmitCplt_FS	1
+../Src/usbd_cdc_if.c:43:15:CDC_Receive_FS	1
+../Src/usbd_cdc_if.c:23:15:CDC_Init_FS	1
+../Src/usbd_cdc_if.c:61:9:CDC_Transmit_Frame	6

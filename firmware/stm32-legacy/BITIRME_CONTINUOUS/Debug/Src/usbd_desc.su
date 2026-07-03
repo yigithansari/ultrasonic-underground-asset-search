@@ -1,0 +1,9 @@
+../Src/usbd_desc.c:117:10:USBD_VCP_DeviceDescriptor	16	static
+../Src/usbd_desc.c:132:10:USBD_VCP_LangIDStrDescriptor	16	static
+../Src/usbd_desc.c:147:10:USBD_VCP_ProductStrDescriptor	16	static
+../Src/usbd_desc.c:166:10:USBD_VCP_ManufacturerStrDescriptor	16	static
+../Src/usbd_desc.c:181:10:USBD_VCP_SerialStrDescriptor	16	static
+../Src/usbd_desc.c:200:10:USBD_VCP_ConfigStrDescriptor	16	static
+../Src/usbd_desc.c:219:10:USBD_VCP_InterfaceStrDescriptor	16	static
+../Src/usbd_desc.c:237:13:Get_SerialNum	24	static
+../Src/usbd_desc.c:261:13:IntToUnicode	32	static

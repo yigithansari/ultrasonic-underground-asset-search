@@ -1,0 +1,57 @@
+Altium Designer Pick and Place Locations
+C:\Users\yigit\OneDrive\Masaüstü\Bitirme\PCB_Project\Project Outputs for Sensor_Kartý_v2.1\Pick Place\Pick Place for Sensor_Kartý_v2.1.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       06.05.26
+Time:       20:11
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mil
+
+Designator Comment            Layer       Footprint          Center-X(mil) Center-Y(mil) Rotation Description                                                                                                
+U2         MCP6024-I/P        TopLayer    DIP-14             970.000       1200.000      0        "MCP6024 Series 5.5 V 10 MHz Rail-to-Rail I/O Operational Amplifier-PDIP-14LD"                             
+U1         LM393P-COMP        TopLayer    DIP-8              1920.000      460.000       0        "DUAL COMPARATORS Comparator, 2 Func, 9000uV Offset-Max, 1300ns Response Time, BIPolar, PDIP8"             
+T2         MPG30N06           TopLayer    TO-220             3570.000      900.000       270      "MPG30N06, 30N06, 60V 30A TO-220 Transistör"                                                               
+T1         k4000004           TopLayer    k4000004           3278.583      828.583       180      "Matching Transformer, 1: 10, Smd; Inductancia: 6Mh; Montaje De Transformador: Pc Board |Prowave K4000004" 
+SEN2       "ULT. SENS."       BottomLayer UW1812ADAP         710.000       2070.000      90       "ULTRASONIC SENSOR DUAL Ø18 SOUND"                                                                         
+SEN1       "ULT. SENS."       BottomLayer UW1812ADAP         3300.000      230.000       270      "ULTRASONIC SENSOR DUAL Ø18 SOUND"                                                                         
+RV3        TRIMPOT_50k        TopLayer    TRIMPOT_DIP        1490.000      390.000       270      "Trimmer, Cermet, Rest 50 Kilohms, Pcb, Pwr-rtg 0.5W, Dim 0.375INLX0.19INWX0.395INH"                       
+RV2        TRIMPOT_10K        TopLayer    TRIMPOT_DIP        210.000       1380.000      270      "Cermet trimmer potentiometer, 25 turns, 10 k?, 0.5 W, THT, on top, 3296W-1-103LF"                         
+RV1        TRIMPOT_10K        TopLayer    TRIMPOT_DIP        1920.000      160.000       180      "Cermet trimmer potentiometer, 25 turns, 10 k?, 0.5 W, THT, on top, 3296W-1-103LF"                         
+R17        RES_AXIAL_100K     TopLayer    DIP_RES_AXIAL      850.000       590.000       180      "AXIAL RESÝSTÖR 100K OHM 1/4W"                                                                             
+R16        RES_AXIAL_1K       TopLayer    DIP_RES_AXIAL      730.000       660.000       0        "RES_AXIAL_1K 1/4W"                                                                                        
+R15        RES_AXIAL_10k      BottomLayer DIP_RES_AXIAL      600.000       1280.000      0        "Fixed Resistor, Metal Film, 0.25W, 10000ohm, 250V, 1% +/-Tol, 100ppm/Cel, Through Hole Mount"             
+R14        RES_AXIAL_10k      TopLayer    DIP_RES_AXIAL      600.000       800.000       0        "Fixed Resistor, Metal Film, 0.25W, 10000ohm, 250V, 1% +/-Tol, 100ppm/Cel, Through Hole Mount"             
+R13        RES_AXIAL_10k      TopLayer    DIP_RES_AXIAL      720.000       1120.000      0        "Fixed Resistor, Metal Film, 0.25W, 10000ohm, 250V, 1% +/-Tol, 100ppm/Cel, Through Hole Mount"             
+R12        RES_AXIAL_100      TopLayer    DIP_RES_AXIAL      50.000        1140.000      0        "Fixed Resistor, Metal Film, 0.6W, 100ohm, 350V, 0.1% +/-Tol, 25ppm/Cel, Through Hole Mount"               
+R11        RES_AXIAL_10k      TopLayer    DIP_RES_AXIAL      940.000       1680.000      270      "Fixed Resistor, Metal Film, 0.25W, 10000ohm, 250V, 1% +/-Tol, 100ppm/Cel, Through Hole Mount"             
+R10        RES_AXIAL_20k      TopLayer    DIP_RES_AXIAL      550.000       1410.000      270      "Fixed Resistor, Metal Film, 0.4W, 20000ohm, 250V, 1% +/-Tol, 50ppm/Cel, Through Hole Mount"               
+R9         RES_AXIAL_100K     TopLayer    DIP_RES_AXIAL      1160.000      410.000       90       "AXIAL RESÝSTÖR 100K OHM 1/4W"                                                                             
+R8         "1/4W %5 AXIAL"    TopLayer    DIP_RES_AXIAL      1660.000      550.000       180      "1/4W %5 AXIAL"                                                                                            
+R7         RES_AXIAL_10k      TopLayer    DIP_RES_AXIAL      1950.000      720.000       90       "Fixed Resistor, Metal Film, 0.25W, 10000ohm, 250V, 1% +/-Tol, 100ppm/Cel, Through Hole Mount"             
+R6         RES_AXIAL_10k      TopLayer    DIP_RES_AXIAL      1380.000      1500.000      0        "Fixed Resistor, Metal Film, 0.25W, 10000ohm, 250V, 1% +/-Tol, 100ppm/Cel, Through Hole Mount"             
+R5         RES_AXIAL_100      TopLayer    DIP_RES_AXIAL      3070.000      1460.000      270      "Fixed Resistor, Metal Film, 0.6W, 100ohm, 350V, 0.1% +/-Tol, 25ppm/Cel, Through Hole Mount"               
+R4         RES_AXIAL_10k      TopLayer    DIP_RES_AXIAL      3790.000      900.000       0        "Fixed Resistor, Metal Film, 0.25W, 10000ohm, 250V, 1% +/-Tol, 100ppm/Cel, Through Hole Mount"             
+R3         RES_AXIAL_10k      TopLayer    DIP_RES_AXIAL      1230.000      1500.000      180      "Fixed Resistor, Metal Film, 0.25W, 10000ohm, 250V, 1% +/-Tol, 100ppm/Cel, Through Hole Mount"             
+R2         RES_AXIAL_100      TopLayer    DIP_RES_AXIAL      3010.000      1080.000      180      "Fixed Resistor, Metal Film, 0.6W, 100ohm, 350V, 0.1% +/-Tol, 25ppm/Cel, Through Hole Mount"               
+R1         RES_AXIAL_100K     TopLayer    DIP_RES_AXIAL      70.000        1890.000      0        "AXIAL RESÝSTÖR 100K OHM 1/4W"                                                                             
+D1         1N4148             TopLayer    DO-35              1140.000      530.000       180      "Rectifier Diode, 1 Phase, 1 Element, 0.2A, 100V V(RRM), Silicon, DO-35"                                   
+CN2        M20-7820842        TopLayer    8PIN_HEADER_FEMALE 1719.370      980.000       180      "2.54mm (0.1) Pitch SIL Vertical PC Tail Socket Assembly, selective gold + tin, 8 contacts""               
+CN1        PJ-002A            TopLayer    PJ-002A            2732.520      338.110       90       "2.0 x 6.5 mm, 2.5 A, Horizontal, Through Hole, Dc Power Jack Connector"                                   
+C15        CAP_POL_3.3nF      TopLayer    DIP_CAP_CER        600.000       450.000       0        "Polyester kapasitör 3.3nF 100v"                                                                           
+C14        CAP_CER_220pF      TopLayer    DIP_CAP_CER        470.000       1035.000      180      "220pF 2000V 5mm kapasitör seramik"                                                                        
+C13        CAP_CER_220pF      TopLayer    DIP_CAP_CER        330.000       1035.000      180      "220pF 2000V 5mm kapasitör seramik"                                                                        
+C12        CAP_CER_220pF      TopLayer    DIP_CAP_CER        185.000       1035.000      180      "220pF 2000V 5mm kapasitör seramik"                                                                        
+C11        CAP_CER_10nF       TopLayer    DIP_CAP_CER        1430.000      660.000       270      "MERCÝMEK KAPASÝTÖR"                                                                                       
+C10        CAP_0.1uF_DIP      TopLayer    DIP_CAP_CER        980.000       700.000       0        "Multilayer Ceramic Capacitors MLCC - Leaded 50V 0.1uF X7R 10% LS=2.54mm"                                  
+C9         CAP_0.1uF_DIP      TopLayer    DIP_CAP_CER        2340.000      360.000       180      "Multilayer Ceramic Capacitors MLCC - Leaded 50V 0.1uF X7R 10% LS=2.54mm"                                  
+C8         CAP_0.1uF_DIP      TopLayer    DIP_CAP_CER        1800.000      1390.000      0        "Multilayer Ceramic Capacitors MLCC - Leaded 50V 0.1uF X7R 10% LS=2.54mm"                                  
+C7         CAP_ALUM_10uF      TopLayer    DIP_CAP_ALUM       1590.000      1400.000      180      "ALUMÝNYUM KAPASÝTÖR 10uF"                                                                                 
+C6         CAP_0.1uF_DIP      TopLayer    DIP_CAP_CER        2200.000      360.000       180      "Multilayer Ceramic Capacitors MLCC - Leaded 50V 0.1uF X7R 10% LS=2.54mm"                                  
+C5         CAP_0.1uF_DIP      TopLayer    DIP_CAP_CER        1270.000      1160.000      270      "Multilayer Ceramic Capacitors MLCC - Leaded 50V 0.1uF X7R 10% LS=2.54mm"                                  
+C4         CAP_CER_10nF       TopLayer    DIP_CAP_CER        3290.000      1130.000      270      "MERCÝMEK KAPASÝTÖR"                                                                                       
+C3         CAP_0.1uF_DIP      TopLayer    DIP_CAP_CER        2760.000      920.000       90       "Multilayer Ceramic Capacitors MLCC - Leaded 50V 0.1uF X7R 10% LS=2.54mm"                                  
+C2         CAP_ALUM_100uF_DIP TopLayer    DIP_CAP_ALUM       2780.000      690.000       90       "WCAP-ATLI Aluminum Electrolytic Capacitors"                                                               
+C1         CAP_0.1uF_DIP      TopLayer    DIP_CAP_CER        240.000       2070.000      270      "Multilayer Ceramic Capacitors MLCC - Leaded 50V 0.1uF X7R 10% LS=2.54mm"                                  

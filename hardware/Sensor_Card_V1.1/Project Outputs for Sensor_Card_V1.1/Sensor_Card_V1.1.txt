@@ -1,0 +1,18 @@
+Comment	Description	Designator	Quantity	Manufacturer	Case/Package
+
+"CAP_0.1uF_DIP"	"Multilayer Ceramic Capacitors MLCC - Leaded 50V 0.1uF X7R 10% LS=2.54mm"	"C1, C3, C4, C5, C6, C7, C8"	"7"	"KEMET"	"Radial"
+"CAP_ALUM_100uF_DIP"	"WCAP-ATLI Aluminum Electrolytic Capacitors"	"C2"	"1"	"Wurth Elektronik"	"Radial"
+"PJ-002A"	"2.0 x 6.5 mm, 2.5 A, Horizontal, Through Hole, Dc Power Jack Connector"	"CN1"	"1"	"Same Sky"	""
+"M20-7820842"	"2.54mm (0.1) Pitch SIL Vertical PC Tail Socket Assembly, selective gold + tin, 8 contacts""	"CN2"	"1"	"Harwin"	"SIL"
+"1N4148"	"Rectifier Diode, 1 Phase, 1 Element, 0.2A, 100V V(RRM), Silicon, DO-35"	"D1, D2, D3"	"3"	"onsemi"	"Axial"
+"RES_AXIAL_470"	"Resistor; Metal Film; Res 470 Ohms; Pwr-Rtg 0.5 W; Tol 5%; Axial; Cut Tape"	"R1"	"1"	"Vishay"	"Axial"
+"FMP200JTF52-10R"	"Metal Film Resistors - Through Hole 10 Ohms 2 W 5 % Axial"	"R2"	"1"	"Yageo Group"	""
+"RES_AXIAL_100"	"Fixed Resistor, Metal Film, 0.6W, 100ohm, 350V, 0.1% +/-Tol, 25ppm/Cel, Through Hole Mount"	"R3, R4"	"2"	"Vishay"	"Axial"
+"RES_AXIAL_20k"	"Fixed Resistor, Metal Film, 0.4W, 20000ohm, 250V, 1% +/-Tol, 50ppm/Cel, Through Hole Mount"	"R5, R6, R9"	"3"	"Yageo Group"	"Axial"
+"RES_AXIAL_10k"	"Fixed Resistor, Metal Film, 0.25W, 10000ohm, 250V, 1% +/-Tol, 100ppm/Cel, Through Hole Mount"	"R7, R8, R10, R11, R12"	"5"	"Yageo Group"	"Axial"
+"TRIMPOT_10K"	"Cermet trimmer potentiometer, 25 turns, 10 k?, 0.5 W, THT, on top, 3296W-1-103LF"	"RV1, RV2"	"2"	"Bourns"	"Radial"
+"TRIMPOT_50k"	"Trimmer, Cermet, Rest 50 Kilohms, Pcb, Pwr-rtg 0.5W, Dim 0.375INLX0.19INWX0.395INH"	"RV3"	"1"	"Bourns"	"Radial"
+"ULT. SENS."	"ULTRASONIC SENSOR DUAL Ø18 SOUND"	"SEN1, SEN2"	"2"	"SOUND COMP."	""
+"k4000004"	"Matching Transformer, 1: 10, Smd; Inductancia: 6Mh; Montaje De Transformador: Pc Board |Prowave K4000004"	"T1"	"1"	"Prowave"	"SMD/SMT"
+"S8050"	"Bipolar (BJT) Single Transistor, NPN, 25 V, 100 MHz, 1 W, 1.5 A, 160"	"T2"	"1"	"onsemi"	"TO-92"
+"TL084ACN"	"Amplifier; Operational; 18 V; 1.4 ma (typ.) @ Degc; 30 V; PDIP; 0 Degc"	"U1"	"1"	"Texas Instruments"	"PDIP"

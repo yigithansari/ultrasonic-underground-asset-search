@@ -1,0 +1,4 @@
+Layer Pairs Export File for PCB: C:\Users\yigit\OneDrive\Masaüstü\Bitirme\PCB_Project\Sensor_Kartý_v2.1.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=sensor_kartý_v2.1-roundholes.txt|DrillLayers=gtl,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=sensor_kartý_v2.1-slotholes.txt|DrillLayers=gtl,gbl
+LayersSetName=Top_Bot_Rect_Holes|DrillFile=sensor_kartý_v2.1-rectholes.txt|DrillLayers=gtl,gbl
