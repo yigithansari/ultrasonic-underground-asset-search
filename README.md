@@ -1,8 +1,3 @@
-\# `README.md`
-
-
-
-````markdown
 
 \# Ultrasonic Underground Asset Search System
 
